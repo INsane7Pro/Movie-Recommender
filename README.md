@@ -31,7 +31,6 @@ To get a local copy up and running follow these simple example steps.
 ## Installation Steps
 
 ### Option 1: Installation from GitHub
-
 Follow these steps to install and set up the project directly from the GitHub repository:
 
 1. **Clone the Repository**
